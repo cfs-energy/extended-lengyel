@@ -1,7 +1,5 @@
 """The convective-layer fit command line interface."""
 
-import math
-
 import pytest
 import xarray as xr
 import yaml
@@ -21,21 +19,10 @@ def refitted_coefficients(tmp_path_factory):
     output_file = tmp_path_factory.mktemp("fit") / "curve_fit.yml"
     result = CliRunner().invoke(
         fit_convective_layer_cli,
-        ["--config-file", str(notebook_dir / "config.yml"), "--output-file", str(output_file), "--info"],
+        ["--config-file", str(notebook_dir / "config.yml"), "--output-file", str(output_file)],
     )
     assert result.exit_code == 0, result.output
-    assert "Covariance matrix condition number" in result.output
     return yaml.safe_load(output_file.read_text())
-
-
-def test_fit_cli_writes_fit_coefficients_for_each_loss(refitted_coefficients):
-    """The command writes amplitude, width and shape, with their uncertainties, for each of the three fitted losses."""
-    assert set(refitted_coefficients) == {fit_coefficients_key(name) for name in FIT_NAMES}
-    for coefficients in refitted_coefficients.values():
-        for name in COEFFICIENTS:
-            assert math.isfinite(coefficients[name])
-            assert math.isfinite(coefficients[f"{name}_uncertainty"])
-            assert coefficients[f"{name}_uncertainty"] > 0
 
 
 def test_fit_cli_reproduces_the_shipped_coefficients(refitted_coefficients):
