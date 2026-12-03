@@ -36,15 +36,17 @@ jobs:
       - name: Install dependencies
         run: poetry install
 
-      - name: Cache radas results
-        id: radas-cache
+      # The downloaded OpenADAS files are determined by radas_config.yml (species and
+      # years), and the downloader reuses files that already exist, so key the cache
+      # on that file alone. Processed outputs are regenerated each run (cheap with
+      # the direct steady-state solve) and handed to build via the artifact below.
+      - name: Cache OpenADAS data files
         uses: actions/cache@v6
         with:
-          path: ./radas_dir
-          key: radas-${{ hashFiles('poetry.lock') }}
-      
+          path: ./radas_dir/data_files
+          key: radas-data-files-${{ hashFiles('radas_config.yml') }}
+
       - name: Make radas data
-        if: steps.radas-cache.outputs.cache-hit != 'true'
         run: |
           poetry run radas -c radas_config.yml \
           -s deuterium -s nitrogen -s neon -s argon -s tungsten
@@ -81,16 +83,11 @@ jobs:
       - name: Install dependencies
         run: poetry install
 
-      - name: Restore radas data
-        uses: actions/cache/restore@v6
-        id: radas-restore
+      - name: Download radas data
+        uses: actions/download-artifact@v8
         with:
+          name: radas_dir
           path: ./radas_dir
-          key: radas-${{ hashFiles('poetry.lock') }}
-
-      - name: Verify Cache
-        if: steps.radas-restore.outputs.cache-hit != 'true'
-        run: exit 1
 
       - name: Test repository
         run: poetry run pytest tests --cov-fail-under=87  # the coverage floor is enforced in CI only, so partial local runs pass
