@@ -1,0 +1,479 @@
+{
+  "metadata": {
+    "skipped_cases": []
+  },
+  "models": {
+    "kallenbach": {
+      "cases": [
+        {
+          "overrides": {
+            "target_electron_temp": 2.34,
+            "seed_impurity_concentration": 0.01,
+            "heat_flux_perp_to_target": 0.5
+          },
+          "outputs": {
+            "divertor_entrance_electron_temp": 37.8750267368043,
+            "divertor_entrance_q_parallel": 139075460.5204854,
+            "separatrix_electron_density": 3.0825871728982e+19,
+            "separatrix_electron_temp": 74.52199498440402,
+            "separatrix_total_pressure": 736.1064685037869,
+            "q_parallel": 140930039.519261,
+            "SOL_momentum_loss_fraction": 0.5681220417557843,
+            "SOL_power_loss_fraction": 0.9322070926866814,
+            "s_parallel_at_cc_interface": 0.029240177382128637,
+            "electron_density_at_cc_interface": 3.187145050472489e+20,
+            "electron_temp_at_cc_interface": 7.196003372125528,
+            "q_parallel_at_cc_interface": 32413387.31848501,
+            "SOL_power_loss_fraction_in_cc": 0.705243484338244,
+            "SOL_momentum_loss_fraction_in_cc": 0.5674187495247173,
+            "electron_temp_ratio_in_cc": 0.3251805035367597,
+            "electron_density_ratio_in_cc": 0.6651402002432505,
+            "model_success": true
+          }
+        },
+        {
+          "overrides": {
+            "target_electron_temp": 2.34,
+            "seed_impurity_concentration": 0.01,
+            "heat_flux_perp_to_target": 2.3
+          },
+          "outputs": {
+            "divertor_entrance_electron_temp": 57.578607030237414,
+            "divertor_entrance_q_parallel": 592102841.3627512,
+            "separatrix_electron_density": 8.398591647331915e+19,
+            "separatrix_electron_temp": 112.78772880581661,
+            "separatrix_total_pressure": 3035.3513767507784,
+            "q_parallel": 600781267.104166,
+            "SOL_momentum_loss_fraction": 0.5182181958204957,
+            "SOL_power_loss_fraction": 0.926835513123074,
+            "s_parallel_at_cc_interface": 0.004252151722587649,
+            "electron_density_at_cc_interface": 1.5777313481147382e+21,
+            "electron_temp_at_cc_interface": 5.996207424305663,
+            "q_parallel_at_cc_interface": 130331991.59461665,
+            "SOL_power_loss_fraction_in_cc": 0.662739342849409,
+            "SOL_momentum_loss_fraction_in_cc": 0.517598101536914,
+            "electron_temp_ratio_in_cc": 0.3902466733413517,
+            "electron_density_ratio_in_cc": 0.6180730438169878,
+            "model_success": true
+          }
+        },
+        {
+          "overrides": {
+            "target_electron_temp": 2.34,
+            "seed_impurity_concentration": 0.01,
+            "heat_flux_perp_to_target": 10.0
+          },
+          "outputs": {
+            "divertor_entrance_electron_temp": 88.07672795021072,
+            "divertor_entrance_q_parallel": 2609997046.5487804,
+            "separatrix_electron_density": 2.377730744870719e+20,
+            "separatrix_electron_temp": 172.64663098202738,
+            "separatrix_total_pressure": 13154.140293043089,
+            "q_parallel": 2677389740.7647886,
+            "SOL_momentum_loss_fraction": 0.5166406839990756,
+            "SOL_power_loss_fraction": 0.9285667137410581,
+            "s_parallel_at_cc_interface": 0.0011758752570938935,
+            "electron_density_at_cc_interface": 6.308790631093352e+21,
+            "electron_temp_at_cc_interface": 6.499250087129651,
+            "q_parallel_at_cc_interface": 571012857.0349666,
+            "SOL_power_loss_fraction_in_cc": 0.665060522854228,
+            "SOL_momentum_loss_fraction_in_cc": 0.5160711528902314,
+            "electron_temp_ratio_in_cc": 0.360041538428235,
+            "electron_density_ratio_in_cc": 0.6720458550732297,
+            "model_success": true
+          }
+        },
+        {
+          "overrides": {
+            "target_electron_temp": 2.34,
+            "seed_impurity_concentration": 0.04,
+            "heat_flux_perp_to_target": 0.5
+          },
+          "outputs": {
+            "divertor_entrance_electron_temp": 44.307455956762844,
+            "divertor_entrance_q_parallel": 218354479.69812894,
+            "separatrix_electron_density": 2.583923464973062e+19,
+            "separatrix_electron_temp": 88.02225619583928,
+            "separatrix_total_pressure": 728.8072173896954,
+            "q_parallel": 222697615.0858571,
+            "SOL_momentum_loss_fraction": 0.5637969107715028,
+            "SOL_power_loss_fraction": 0.9570985163230619,
+            "s_parallel_at_cc_interface": 0.029240177382128637,
+            "electron_density_at_cc_interface": 3.0204138379043694e+20,
+            "electron_temp_at_cc_interface": 7.520018731715924,
+            "q_parallel_at_cc_interface": 33778736.410283186,
+            "SOL_power_loss_fraction_in_cc": 0.717157622995322,
+            "SOL_momentum_loss_fraction_in_cc": 0.5632071653652704,
+            "electron_temp_ratio_in_cc": 0.31116943766788424,
+            "electron_density_ratio_in_cc": 0.7018569013530904,
+            "model_success": true
+          }
+        },
+        {
+          "overrides": {
+            "target_electron_temp": 2.34,
+            "seed_impurity_concentration": 0.04,
+            "heat_flux_perp_to_target": 2.3
+          },
+          "outputs": {
+            "divertor_entrance_electron_temp": 67.83866500670494,
+            "divertor_entrance_q_parallel": 943592303.771827,
+            "separatrix_electron_density": 7.0048021338217685e+19,
+            "separatrix_electron_temp": 133.90894607051004,
+            "separatrix_total_pressure": 3005.703091264007,
+            "q_parallel": 966951811.4761549,
+            "SOL_momentum_loss_fraction": 0.5134659422432399,
+            "SOL_power_loss_fraction": 0.9545418177034038,
+            "s_parallel_at_cc_interface": 0.004252151722587649,
+            "electron_density_at_cc_interface": 1.499025386259628e+21,
+            "electron_temp_at_cc_interface": 6.24688750429296,
+            "q_parallel_at_cc_interface": 132722641.11458342,
+            "SOL_power_loss_fraction_in_cc": 0.6688140670727118,
+            "SOL_momentum_loss_fraction_in_cc": 0.5126443134440696,
+            "electron_temp_ratio_in_cc": 0.37458654384153944,
+            "electron_density_ratio_in_cc": 0.6505248180539227,
+            "model_success": true
+          }
+        },
+        {
+          "overrides": {
+            "target_electron_temp": 2.34,
+            "seed_impurity_concentration": 0.04,
+            "heat_flux_perp_to_target": 10.0
+          },
+          "outputs": {
+            "divertor_entrance_electron_temp": 104.08323889422277,
+            "divertor_entrance_q_parallel": 4232035634.0979805,
+            "separatrix_electron_density": 1.9696401400753737e+20,
+            "separatrix_electron_temp": 206.28620229136604,
+            "separatrix_total_pressure": 13019.618679367737,
+            "q_parallel": 4438709620.776494,
+            "SOL_momentum_loss_fraction": 0.5116470587061788,
+            "SOL_power_loss_fraction": 0.9569120171187774,
+            "s_parallel_at_cc_interface": 0.0011758752570938935,
+            "electron_density_at_cc_interface": 5.985681721281463e+21,
+            "electron_temp_at_cc_interface": 6.776107175422875,
+            "q_parallel_at_cc_interface": 585211561.5516601,
+            "SOL_power_loss_fraction_in_cc": 0.6731864906297604,
+            "SOL_momentum_loss_fraction_in_cc": 0.5107881277183226,
+            "electron_temp_ratio_in_cc": 0.34533101962838536,
+            "electron_density_ratio_in_cc": 0.7083230936046867,
+            "model_success": true
+          }
+        },
+        {
+          "overrides": {
+            "target_electron_temp": 5.0,
+            "seed_impurity_concentration": 0.01,
+            "heat_flux_perp_to_target": 0.5
+          },
+          "outputs": {
+            "divertor_entrance_electron_temp": 31.067399201585815,
+            "divertor_entrance_q_parallel": 68881603.01589644,
+            "separatrix_electron_density": 1.677739329769583e+19,
+            "separatrix_electron_temp": 60.9439507302661,
+            "separatrix_total_pressure": 327.6389175342119,
+            "q_parallel": 69652473.1069745,
+            "SOL_momentum_loss_fraction": 0.33621304084731707,
+            "SOL_power_loss_fraction": 0.8628346646621242,
+            "s_parallel_at_cc_interface": 0.05560370788155004,
+            "electron_density_at_cc_interface": 1.2531146347108729e+20,
+            "electron_temp_at_cc_interface": 8.148802467652182,
+            "q_parallel_at_cc_interface": 18307155.288552985,
+            "SOL_power_loss_fraction_in_cc": 0.47813274753809776,
+            "SOL_momentum_loss_fraction_in_cc": 0.335340504992768,
+            "electron_temp_ratio_in_cc": 0.6135870908453364,
+            "electron_density_ratio_in_cc": 0.5416178933063386,
+            "model_success": true
+          }
+        },
+        {
+          "overrides": {
+            "target_electron_temp": 5.0,
+            "seed_impurity_concentration": 0.01,
+            "heat_flux_perp_to_target": 2.3
+          },
+          "outputs": {
+            "divertor_entrance_electron_temp": 47.76339412698506,
+            "divertor_entrance_q_parallel": 305635954.22521687,
+            "separatrix_electron_density": 4.6577331118544355e+19,
+            "separatrix_electron_temp": 93.33174143733407,
+            "separatrix_total_pressure": 1392.9786292522328,
+            "q_parallel": 308799286.5615426,
+            "SOL_momentum_loss_fraction": 0.2818127873584977,
+            "SOL_power_loss_fraction": 0.857665747365053,
+            "s_parallel_at_cc_interface": 0.008085977015833738,
+            "electron_density_at_cc_interface": 5.973926669614214e+20,
+            "electron_temp_at_cc_interface": 7.265616855294086,
+            "q_parallel_at_cc_interface": 77524975.56797192,
+            "SOL_power_loss_fraction_in_cc": 0.43305089301956134,
+            "SOL_momentum_loss_fraction_in_cc": 0.2807013289593021,
+            "electron_temp_ratio_in_cc": 0.6881728144468221,
+            "electron_density_ratio_in_cc": 0.522614854830393,
+            "model_success": true
+          }
+        },
+        {
+          "overrides": {
+            "target_electron_temp": 5.0,
+            "seed_impurity_concentration": 0.01,
+            "heat_flux_perp_to_target": 10.0
+          },
+          "outputs": {
+            "divertor_entrance_electron_temp": 72.19611502332435,
+            "divertor_entrance_q_parallel": 1290187497.4970117,
+            "separatrix_electron_density": 1.2718470314410695e+20,
+            "separatrix_electron_temp": 140.89590885110837,
+            "separatrix_total_pressure": 5742.138647340088,
+            "q_parallel": 1308759830.4813116,
+            "SOL_momentum_loss_fraction": 0.24250366176863491,
+            "SOL_power_loss_fraction": 0.8539016561498264,
+            "s_parallel_at_cc_interface": 0.0011758752570938935,
+            "electron_density_at_cc_interface": 2.752187694975689e+21,
+            "electron_temp_at_cc_interface": 6.495924531329236,
+            "q_parallel_at_cc_interface": 318171342.75916195,
+            "SOL_power_loss_fraction_in_cc": 0.3990419059340391,
+            "SOL_momentum_loss_fraction_in_cc": 0.24073255031372287,
+            "electron_temp_ratio_in_cc": 0.7697133758074725,
+            "electron_density_ratio_in_cc": 0.49321440522568744,
+            "model_success": true
+          }
+        },
+        {
+          "overrides": {
+            "target_electron_temp": 5.0,
+            "seed_impurity_concentration": 0.04,
+            "heat_flux_perp_to_target": 0.5
+          },
+          "outputs": {
+            "divertor_entrance_electron_temp": 35.364741493649156,
+            "divertor_entrance_q_parallel": 99654023.98227286,
+            "separatrix_electron_density": 1.4520046204416588e+19,
+            "separatrix_electron_temp": 70.33474289243556,
+            "separatrix_total_pressure": 327.24897310196843,
+            "q_parallel": 101547572.48469204,
+            "SOL_momentum_loss_fraction": 0.3354220878419746,
+            "SOL_power_loss_fraction": 0.9059169378973939,
+            "s_parallel_at_cc_interface": 0.05560370788155004,
+            "electron_density_at_cc_interface": 1.2058022301362412e+20,
+            "electron_temp_at_cc_interface": 8.4560840123942,
+            "q_parallel_at_cc_interface": 19072110.355328348,
+            "SOL_power_loss_fraction_in_cc": 0.4990640054797597,
+            "SOL_momentum_loss_fraction_in_cc": 0.3343614992580719,
+            "electron_temp_ratio_in_cc": 0.5912902464866042,
+            "electron_density_ratio_in_cc": 0.5628695084157863,
+            "model_success": true
+          }
+        },
+        {
+          "overrides": {
+            "target_electron_temp": 5.0,
+            "seed_impurity_concentration": 0.04,
+            "heat_flux_perp_to_target": 2.3
+          },
+          "outputs": {
+            "divertor_entrance_electron_temp": 55.01078715669543,
+            "divertor_entrance_q_parallel": 452281215.5640296,
+            "separatrix_electron_density": 4.005343067770002e+19,
+            "separatrix_electron_temp": 108.45345891210309,
+            "separatrix_total_pressure": 1391.949944739259,
+            "q_parallel": 460734106.3590066,
+            "SOL_momentum_loss_fraction": 0.28128202056451856,
+            "SOL_power_loss_fraction": 0.9046027787151192,
+            "s_parallel_at_cc_interface": 0.008085977015833738,
+            "electron_density_at_cc_interface": 5.7846405923650424e+20,
+            "electron_temp_at_cc_interface": 7.496755371871627,
+            "q_parallel_at_cc_interface": 79540957.69065067,
+            "SOL_power_loss_fraction_in_cc": 0.4474198604854338,
+            "SOL_momentum_loss_fraction_in_cc": 0.2800672720299876,
+            "electron_temp_ratio_in_cc": 0.6669552028815512,
+            "electron_density_ratio_in_cc": 0.5397159545795386,
+            "model_success": true
+          }
+        },
+        {
+          "overrides": {
+            "target_electron_temp": 5.0,
+            "seed_impurity_concentration": 0.04,
+            "heat_flux_perp_to_target": 10.0
+          },
+          "outputs": {
+            "divertor_entrance_electron_temp": 83.47227445143277,
+            "divertor_entrance_q_parallel": 1930615903.3381512,
+            "separatrix_electron_density": 1.08904034069205e+20,
+            "separatrix_electron_temp": 164.4215635893041,
+            "separatrix_total_pressure": 5737.770380034647,
+            "q_parallel": 1987815420.8504763,
+            "SOL_momentum_loss_fraction": 0.24192694553213512,
+            "SOL_power_loss_fraction": 0.903809796093267,
+            "s_parallel_at_cc_interface": 0.0011758752570938935,
+            "electron_density_at_cc_interface": 2.682316769257862e+21,
+            "electron_temp_at_cc_interface": 6.6598500701745404,
+            "q_parallel_at_cc_interface": 322868862.8142266,
+            "SOL_power_loss_fraction_in_cc": 0.4077831817106071,
+            "SOL_momentum_loss_fraction_in_cc": 0.24013002520019544,
+            "electron_temp_ratio_in_cc": 0.7507676520214757,
+            "electron_density_ratio_in_cc": 0.5060620104994005,
+            "model_success": true
+          }
+        },
+        {
+          "overrides": {
+            "target_electron_temp": 10.0,
+            "seed_impurity_concentration": 0.01,
+            "heat_flux_perp_to_target": 0.5
+          },
+          "outputs": {
+            "divertor_entrance_electron_temp": 27.990441733170375,
+            "divertor_entrance_q_parallel": 45832371.492611736,
+            "separatrix_electron_density": 1.0836136069043247e+19,
+            "separatrix_electron_temp": 54.28747175099421,
+            "separatrix_total_pressure": 188.50134700851538,
+            "q_parallel": 46230272.44207379,
+            "SOL_momentum_loss_fraction": 0.184179260561934,
+            "SOL_power_loss_fraction": 0.7933433873180837,
+            "s_parallel_at_cc_interface": 0.05560370788155004,
+            "electron_density_at_cc_interface": 5.454025485892397e+19,
+            "electron_temp_at_cc_interface": 10.768935515945977,
+            "q_parallel_at_cc_interface": 13378004.807155775,
+            "SOL_power_loss_fraction_in_cc": 0.2858582693040391,
+            "SOL_momentum_loss_fraction_in_cc": 0.18289311797110253,
+            "electron_temp_ratio_in_cc": 0.9285968873332574,
+            "electron_density_ratio_in_cc": 0.4399685661102437,
+            "model_success": true
+          }
+        },
+        {
+          "overrides": {
+            "target_electron_temp": 10.0,
+            "seed_impurity_concentration": 0.01,
+            "heat_flux_perp_to_target": 2.3
+          },
+          "outputs": {
+            "divertor_entrance_electron_temp": 43.209659607693105,
+            "divertor_entrance_q_parallel": 212008457.2112385,
+            "separatrix_electron_density": 3.1143182482792784e+19,
+            "separatrix_electron_temp": 84.04949049693757,
+            "separatrix_total_pressure": 838.7614688612606,
+            "q_parallel": 213615111.7106143,
+            "SOL_momentum_loss_fraction": 0.15660977375216711,
+            "SOL_power_loss_fraction": 0.794256645958745,
+            "s_parallel_at_cc_interface": 0.008085977015833738,
+            "electron_density_at_cc_interface": 2.4913329134775796e+20,
+            "electron_temp_at_cc_interface": 10.492449109206115,
+            "q_parallel_at_cc_interface": 59371197.49548374,
+            "SOL_power_loss_fraction_in_cc": 0.2597439261591056,
+            "SOL_momentum_loss_fraction_in_cc": 0.15546432002785826,
+            "electron_temp_ratio_in_cc": 0.953066333314494,
+            "electron_density_ratio_in_cc": 0.44306238215082405,
+            "model_success": true
+          }
+        },
+        {
+          "overrides": {
+            "target_electron_temp": 10.0,
+            "seed_impurity_concentration": 0.01,
+            "heat_flux_perp_to_target": 10.0
+          },
+          "outputs": {
+            "divertor_entrance_electron_temp": 65.5192025254622,
+            "divertor_entrance_q_parallel": 909887464.0266418,
+            "separatrix_electron_density": 8.628740194845318e+19,
+            "separatrix_electron_temp": 127.46634068358698,
+            "separatrix_total_pressure": 3524.384810788862,
+            "q_parallel": 918626398.9735776,
+            "SOL_momentum_loss_fraction": 0.12731825309130917,
+            "SOL_power_loss_fraction": 0.7919274589853026,
+            "s_parallel_at_cc_interface": 0.0022360679774997894,
+            "electron_density_at_cc_interface": 1.0340989446962359e+21,
+            "electron_temp_at_cc_interface": 10.620212836902294,
+            "q_parallel_at_cc_interface": 252162330.68270275,
+            "SOL_power_loss_fraction_in_cc": 0.24199253488766648,
+            "SOL_momentum_loss_fraction_in_cc": 0.126015987932941,
+            "electron_temp_ratio_in_cc": 0.9416007149360297,
+            "electron_density_ratio_in_cc": 0.46409481121009744,
+            "model_success": true
+          }
+        },
+        {
+          "overrides": {
+            "target_electron_temp": 10.0,
+            "seed_impurity_concentration": 0.04,
+            "heat_flux_perp_to_target": 0.5
+          },
+          "outputs": {
+            "divertor_entrance_electron_temp": 30.772236315028028,
+            "divertor_entrance_q_parallel": 59428022.47584019,
+            "separatrix_electron_density": 9.687698265746563e+18,
+            "separatrix_electron_temp": 60.72010240067834,
+            "separatrix_total_pressure": 188.4922467913274,
+            "q_parallel": 60507126.45443525,
+            "SOL_momentum_loss_fraction": 0.1841398728989192,
+            "SOL_power_loss_fraction": 0.8421046768596472,
+            "s_parallel_at_cc_interface": 0.05560370788155004,
+            "electron_density_at_cc_interface": 5.401114851209068e+19,
+            "electron_temp_at_cc_interface": 10.874441982264976,
+            "q_parallel_at_cc_interface": 13602279.687413149,
+            "SOL_power_loss_fraction_in_cc": 0.29763300686591265,
+            "SOL_momentum_loss_fraction_in_cc": 0.18289397117969364,
+            "electron_temp_ratio_in_cc": 0.9195874157321272,
+            "electron_density_ratio_in_cc": 0.44427860518826773,
+            "model_success": true
+          }
+        },
+        {
+          "overrides": {
+            "target_electron_temp": 10.0,
+            "seed_impurity_concentration": 0.04,
+            "heat_flux_perp_to_target": 2.3
+          },
+          "outputs": {
+            "divertor_entrance_electron_temp": 48.31497343356207,
+            "divertor_entrance_q_parallel": 284611063.3788718,
+            "separatrix_electron_density": 2.755910499029012e+19,
+            "separatrix_electron_temp": 94.9807779699637,
+            "separatrix_total_pressure": 838.7667940381081,
+            "q_parallel": 289121096.3123107,
+            "SOL_momentum_loss_fraction": 0.156615126166204,
+            "SOL_power_loss_fraction": 0.8479878955378005,
+            "s_parallel_at_cc_interface": 0.008085977015833738,
+            "electron_density_at_cc_interface": 2.4752615969727057e+20,
+            "electron_temp_at_cc_interface": 10.560700922936167,
+            "q_parallel_at_cc_interface": 60011222.70399082,
+            "SOL_power_loss_fraction_in_cc": 0.26763854634926654,
+            "SOL_momentum_loss_fraction_in_cc": 0.15547445241854863,
+            "electron_temp_ratio_in_cc": 0.9469068457645256,
+            "electron_density_ratio_in_cc": 0.4459390864893303,
+            "model_success": true
+          }
+        },
+        {
+          "overrides": {
+            "target_electron_temp": 10.0,
+            "seed_impurity_concentration": 0.04,
+            "heat_flux_perp_to_target": 10.0
+          },
+          "outputs": {
+            "divertor_entrance_electron_temp": 73.78119645605925,
+            "divertor_entrance_q_parallel": 1242055634.8384318,
+            "separatrix_electron_density": 7.59411242099836e+19,
+            "separatrix_electron_temp": 144.82493315607542,
+            "separatrix_total_pressure": 3524.201823534799,
+            "q_parallel": 1269329434.7646508,
+            "SOL_momentum_loss_fraction": 0.1272729346426179,
+            "SOL_power_loss_fraction": 0.8494155649848507,
+            "s_parallel_at_cc_interface": 0.0022360679774997894,
+            "electron_density_at_cc_interface": 1.0258943876601908e+21,
+            "electron_temp_at_cc_interface": 10.705270400501501,
+            "q_parallel_at_cc_interface": 255337562.84918916,
+            "SOL_power_loss_fraction_in_cc": 0.25141740349801944,
+            "SOL_momentum_loss_fraction_in_cc": 0.12602600983657863,
+            "electron_temp_ratio_in_cc": 0.9341193286936067,
+            "electron_density_ratio_in_cc": 0.46780639438523325,
+            "model_success": true
+          }
+        }
+      ]
+    }
+  }
+}
