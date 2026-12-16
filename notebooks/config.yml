@@ -1,9 +1,9 @@
 base:
   impurity_species: Nitrogen
   reference_ne_tau: 0.5 ms n20
-  ion_mass: 2.0 amu
+  average_ion_mass: 2.0 amu
   sheath_heat_transmission_factor: 8.0
-  divertor_broadening_factor: 3.0
+  heat_flux_broadening_factor: 3.0
   divertor_parallel_length: 5.0 m
   parallel_connection_length: 20 m
   fraction_of_P_SOL_to_divertor: 2/3
@@ -18,7 +18,7 @@ machine_geometry:
 
 target_constraints:
   heat_flux_perp_to_target: 2.3 MW / m**2
-  impurity_fraction: 4 %
+  seed_impurity_concentration: 4 %
   hydrogen_effective_ionization_energy: 15.0 eV
 
 fast_neutrals:
@@ -44,7 +44,7 @@ AUG_39520_t5s:
 
 AUG_39520_t5s_reference:
   separatrix_electron_density: 3.3e19/m^3
-  seperatrix_electron_temp: 100eV
+  separatrix_electron_temp: 100eV
   divertor_neutral_pressure: 1.9Pa
   nitrogen_concentration: 2%
   argon_concentration: 0.1%
