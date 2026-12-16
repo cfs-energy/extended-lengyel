@@ -1,36 +1,31 @@
 #!/usr/bin/env python3
+"""Execute every notebook in this folder, as the CI notebook job does, without changing the notebook files.
+
+Notebooks in subfolders are left alone.
+"""
+
 import subprocess
+import sys
+import tempfile
 from pathlib import Path
 
-def execute_notebooks():
-    """Executes all Jupyter notebooks in the script folder."""
-    folder_path = Path(__file__).parent
+
+def execute_notebooks() -> bool:
+    """Execute all Jupyter notebooks in the script folder. Return True if none raised an error."""
     all_passed = True
-
-    for filepath in sorted(folder_path.glob("*.ipynb")):
-        print(f"Executing: {filepath}")
-
-        try:
-            subprocess.run(
-                [
-                    "jupyter", "nbconvert",
-                    "--ClearMetadataPreprocessor.enabled=True",
-                    "--execute",
-                    "--to", "notebook",
-                    "--inplace",
-                    str(filepath)
-                ],
-                check=True,
+    with tempfile.TemporaryDirectory() as executed_dir:
+        for filepath in sorted(Path(__file__).parent.glob("*.ipynb")):
+            print(f"Executing: {filepath}", flush=True)
+            result = subprocess.run(
+                ["jupyter", "nbconvert", "--execute", "--to", "notebook", "--output-dir", executed_dir, str(filepath)],
                 capture_output=True,
                 text=True,
             )
-            print(f"Successfully executed: {filepath}")
-        except subprocess.CalledProcessError as e:
-            print(f"Error executing {filepath}:")
-            print(e.stderr)
-            all_passed = False
+            if result.returncode != 0:
+                print(f"Error executing {filepath}:\n{result.stderr}")
+                all_passed = False
+    return all_passed
 
-    assert all_passed
 
 if __name__ == "__main__":
-    execute_notebooks()
+    sys.exit(0 if execute_notebooks() else 1)

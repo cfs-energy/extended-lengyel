@@ -1,0 +1,659 @@
+{
+  "metadata": {
+    "skipped_cases": [
+      {
+        "model": "forward",
+        "overrides": {
+          "seed_impurity_concentration": 0.06,
+          "separatrix_electron_density": 3.3
+        },
+        "reason": "non-converged"
+      },
+      {
+        "model": "forward",
+        "overrides": {
+          "seed_impurity_concentration": 0.1,
+          "separatrix_electron_density": 2.5
+        },
+        "reason": "non-converged"
+      },
+      {
+        "model": "forward",
+        "overrides": {
+          "seed_impurity_concentration": 0.1,
+          "separatrix_electron_density": 3.3
+        },
+        "reason": "non-converged"
+      },
+      {
+        "model": "forward",
+        "overrides": {
+          "seed_impurity_concentration": 0.038,
+          "separatrix_electron_density": 3.3,
+          "power_crossing_separatrix": 4.0
+        },
+        "reason": "non-converged"
+      },
+      {
+        "model": "forward_pdiv",
+        "overrides": {
+          "seed_impurity_concentration": 0.02,
+          "target_neutral_pressure": 2.0
+        },
+        "reason": "non-converged"
+      },
+      {
+        "model": "forward_pdiv",
+        "overrides": {
+          "seed_impurity_concentration": 0.02,
+          "target_neutral_pressure": 5.0
+        },
+        "reason": "non-converged"
+      },
+      {
+        "model": "forward_pdiv",
+        "overrides": {
+          "seed_impurity_concentration": 0.038,
+          "target_neutral_pressure": 2.0
+        },
+        "reason": "non-converged"
+      },
+      {
+        "model": "forward_pdiv",
+        "overrides": {
+          "seed_impurity_concentration": 0.038,
+          "target_neutral_pressure": 5.0
+        },
+        "reason": "non-converged"
+      },
+      {
+        "model": "forward_pdiv",
+        "overrides": {
+          "seed_impurity_concentration": 0.06,
+          "target_neutral_pressure": 2.0
+        },
+        "reason": "non-converged"
+      },
+      {
+        "model": "forward_pdiv",
+        "overrides": {
+          "seed_impurity_concentration": 0.06,
+          "target_neutral_pressure": 5.0
+        },
+        "reason": "non-converged"
+      },
+      {
+        "model": "inverse_pdiv",
+        "overrides": {
+          "target_electron_temp": 2.34,
+          "target_neutral_pressure": 5.0
+        },
+        "reason": "non-converged"
+      },
+      {
+        "model": "inverse_pdiv",
+        "overrides": {
+          "target_electron_temp": 5.0,
+          "target_neutral_pressure": 5.0
+        },
+        "reason": "non-converged"
+      },
+      {
+        "model": "inverse_pdiv",
+        "overrides": {
+          "target_electron_temp": 10.0,
+          "target_neutral_pressure": 5.0
+        },
+        "reason": "non-converged"
+      }
+    ]
+  },
+  "models": {
+    "forward": {
+      "cases": [
+        {
+          "overrides": {
+            "seed_impurity_concentration": 0.01,
+            "separatrix_electron_density": 2.5
+          },
+          "outputs": {
+            "target_electron_temp": 64.92614843943933,
+            "target_electron_flux": 1.4699504730405923e+24,
+            "target_neutral_pressure": 0.5057310493157734,
+            "alpha_t": 0.18602975371393068,
+            "q_parallel": 432966863.5628613,
+            "heat_flux_perp_to_target": 6402106.391770187,
+            "separatrix_z_effective": 1.2405399253880995,
+            "separatrix_electron_temp": 108.8937373423237,
+            "converged": true
+          }
+        },
+        {
+          "overrides": {
+            "seed_impurity_concentration": 0.01,
+            "separatrix_electron_density": 3.3
+          },
+          "outputs": {
+            "target_electron_temp": 34.79493648114636,
+            "target_electron_flux": 2.486991730954541e+24,
+            "target_neutral_pressure": 0.8556403503402655,
+            "alpha_t": 0.27925275208336825,
+            "q_parallel": 403794957.73157233,
+            "heat_flux_perp_to_target": 5804849.089095603,
+            "separatrix_z_effective": 1.2422943474559316,
+            "separatrix_electron_temp": 102.1854884531147,
+            "converged": true
+          }
+        },
+        {
+          "overrides": {
+            "seed_impurity_concentration": 0.038,
+            "separatrix_electron_density": 2.5
+          },
+          "outputs": {
+            "target_electron_temp": 50.747710403265394,
+            "target_electron_flux": 1.6372505597853888e+24,
+            "target_neutral_pressure": 0.5632900283234488,
+            "alpha_t": 0.2873179318928929,
+            "q_parallel": 390434326.82189417,
+            "heat_flux_perp_to_target": 5573553.122880382,
+            "separatrix_z_effective": 1.857864298583584,
+            "separatrix_electron_temp": 107.229520693403,
+            "converged": true
+          }
+        },
+        {
+          "overrides": {
+            "seed_impurity_concentration": 0.038,
+            "separatrix_electron_density": 3.3
+          },
+          "outputs": {
+            "target_electron_temp": 0.40790482752601953,
+            "target_electron_flux": 3.386238052736041e+24,
+            "target_neutral_pressure": 1.165022737195247,
+            "alpha_t": 0.43474558314620065,
+            "q_parallel": 334492809.37378544,
+            "heat_flux_perp_to_target": 92656.7099792111,
+            "separatrix_z_effective": 1.870550935076357,
+            "separatrix_electron_temp": 100.49463603519123,
+            "converged": true
+          }
+        },
+        {
+          "overrides": {
+            "seed_impurity_concentration": 0.06,
+            "separatrix_electron_density": 2.5
+          },
+          "outputs": {
+            "target_electron_temp": 34.74932397194194,
+            "target_electron_flux": 1.9497748163569377e+24,
+            "target_neutral_pressure": 0.6708128483852894,
+            "alpha_t": 0.37322295213014495,
+            "q_parallel": 353445342.1516084,
+            "heat_flux_perp_to_target": 4544973.560350255,
+            "separatrix_z_effective": 2.344059855068007,
+            "separatrix_electron_temp": 105.67905294813136,
+            "converged": true
+          }
+        },
+        {
+          "overrides": {
+            "seed_impurity_concentration": 0.038,
+            "separatrix_electron_density": 3.3,
+            "power_crossing_separatrix": 8.0
+          },
+          "outputs": {
+            "target_electron_temp": 41.34429127524429,
+            "target_electron_flux": 2.564703618590673e+24,
+            "target_neutral_pressure": 0.8823768392215786,
+            "alpha_t": 0.3333435236339954,
+            "q_parallel": 518712798.674549,
+            "heat_flux_perp_to_target": 7113007.7289992245,
+            "separatrix_z_effective": 1.8736048693788048,
+            "separatrix_electron_temp": 114.85996877270664,
+            "converged": true
+          }
+        }
+      ]
+    },
+    "forward_pdiv": {
+      "cases": [
+        {
+          "overrides": {
+            "seed_impurity_concentration": 0.02,
+            "target_neutral_pressure": 1.0
+          },
+          "outputs": {
+            "target_electron_temp": 25.46277643484459,
+            "separatrix_electron_density": 3.3252604306705502e+19,
+            "target_electron_flux": 2.9065853714435495e+24,
+            "alpha_t": 0.33665362306476837,
+            "q_parallel": 377818700.39007926,
+            "heat_flux_perp_to_target": 4964658.550226979,
+            "separatrix_z_effective": 1.4659821482207989,
+            "separatrix_electron_temp": 101.48556137499956,
+            "converged": true
+          }
+        },
+        {
+          "overrides": {
+            "seed_impurity_concentration": 0.038,
+            "target_neutral_pressure": 1.0
+          },
+          "outputs": {
+            "target_electron_temp": 20.592039213091002,
+            "separatrix_electron_density": 2.966960716494568e+19,
+            "target_electron_flux": 2.906585318635211e+24,
+            "alpha_t": 0.37403922685972807,
+            "q_parallel": 358390116.7490434,
+            "heat_flux_perp_to_target": 4014976.21243572,
+            "separatrix_z_effective": 1.8646072846612107,
+            "separatrix_electron_temp": 102.56749353629564,
+            "converged": true
+          }
+        },
+        {
+          "overrides": {
+            "seed_impurity_concentration": 0.06,
+            "target_neutral_pressure": 1.0
+          },
+          "outputs": {
+            "target_electron_temp": 15.575486821416929,
+            "separatrix_electron_density": 2.556094191398949e+19,
+            "target_electron_flux": 2.9065855672159355e+24,
+            "alpha_t": 0.3896819806476911,
+            "q_parallel": 347745498.00552213,
+            "heat_flux_perp_to_target": 3036863.6047252635,
+            "separatrix_z_effective": 2.3463592503692263,
+            "separatrix_electron_temp": 104.62831955973839,
+            "converged": true
+          }
+        },
+        {
+          "overrides": {
+            "seed_impurity_concentration": 0.005,
+            "target_neutral_pressure": 2.0
+          },
+          "outputs": {
+            "target_electron_temp": 10.363779946201719,
+            "separatrix_electron_density": 4.690517264340359e+19,
+            "target_electron_flux": 5.813170748945003e+24,
+            "alpha_t": 0.4008993068478476,
+            "q_parallel": 355760690.91454977,
+            "heat_flux_perp_to_target": 4041399.719929173,
+            "separatrix_z_effective": 1.1327850726686046,
+            "separatrix_electron_temp": 97.09239344155411,
+            "converged": true
+          }
+        },
+        {
+          "overrides": {
+            "seed_impurity_concentration": 0.01,
+            "target_neutral_pressure": 2.0
+          },
+          "outputs": {
+            "target_electron_temp": 8.349239887604124,
+            "separatrix_electron_density": 4.36338109817266e+19,
+            "target_electron_flux": 5.81317069884758e+24,
+            "alpha_t": 0.40496572901998346,
+            "q_parallel": 352774477.03931594,
+            "heat_flux_perp_to_target": 3255821.2956808535,
+            "separatrix_z_effective": 1.2455255906105271,
+            "separatrix_electron_temp": 97.7006597073381,
+            "converged": true
+          }
+        },
+        {
+          "overrides": {
+            "seed_impurity_concentration": 0.015,
+            "target_neutral_pressure": 2.0
+          },
+          "outputs": {
+            "target_electron_temp": 6.445710327952587,
+            "separatrix_electron_density": 4.090589560307952e+19,
+            "target_electron_flux": 5.813170640797645e+24,
+            "alpha_t": 0.4089624071323794,
+            "q_parallel": 349883903.86097956,
+            "heat_flux_perp_to_target": 2513531.8932601125,
+            "separatrix_z_effective": 1.3579125232003548,
+            "separatrix_electron_temp": 98.28921964567854,
+            "converged": true
+          }
+        },
+        {
+          "overrides": {
+            "seed_impurity_concentration": 0.02,
+            "target_neutral_pressure": 1.5
+          },
+          "outputs": {
+            "target_electron_temp": 12.049190927691212,
+            "separatrix_electron_density": 3.605103646578145e+19,
+            "target_electron_flux": 4.3598780767265255e+24,
+            "alpha_t": 0.37606783479562195,
+            "q_parallel": 361917561.62569755,
+            "heat_flux_perp_to_target": 3523974.6449454264,
+            "separatrix_z_effective": 1.4681865678756885,
+            "separatrix_electron_temp": 100.05415710352491,
+            "converged": true
+          }
+        }
+      ]
+    },
+    "inverse": {
+      "cases": [
+        {
+          "overrides": {
+            "target_electron_temp": 1.5,
+            "separatrix_electron_density": 2.5
+          },
+          "outputs": {
+            "seed_impurity_concentration": 0.06815875467137042,
+            "target_electron_flux": 3.665483804993323e+24,
+            "target_neutral_pressure": 1.2610962103469836,
+            "alpha_t": 0.4083206046994278,
+            "q_parallel": 338991491.162396,
+            "heat_flux_perp_to_target": 368827.34173178836,
+            "separatrix_z_effective": 2.526005679406144,
+            "separatrix_electron_temp": 104.88303580659326,
+            "converged": true
+          }
+        },
+        {
+          "overrides": {
+            "target_electron_temp": 1.5,
+            "separatrix_electron_density": 3.3
+          },
+          "outputs": {
+            "seed_impurity_concentration": 0.0358319192255341,
+            "target_electron_flux": 4.642435187383787e+24,
+            "target_neutral_pressure": 1.5972127372697116,
+            "alpha_t": 0.4221996455056094,
+            "q_parallel": 339831569.13944733,
+            "heat_flux_perp_to_target": 467129.885280723,
+            "separatrix_z_effective": 1.8216216786889177,
+            "separatrix_electron_temp": 100.63426116737621,
+            "converged": true
+          }
+        },
+        {
+          "overrides": {
+            "target_electron_temp": 2.34,
+            "separatrix_electron_density": 2.5
+          },
+          "outputs": {
+            "seed_impurity_concentration": 0.06676639447275563,
+            "target_electron_flux": 3.903091883950483e+24,
+            "target_neutral_pressure": 1.3428443952693958,
+            "alpha_t": 0.40318429101427367,
+            "q_parallel": 341241810.2535648,
+            "heat_flux_perp_to_target": 612667.9712306613,
+            "separatrix_z_effective": 2.4951778789969,
+            "separatrix_electron_temp": 104.90294738007353,
+            "converged": true
+          }
+        },
+        {
+          "overrides": {
+            "target_electron_temp": 2.34,
+            "separatrix_electron_density": 3.3
+          },
+          "outputs": {
+            "seed_impurity_concentration": 0.03454807400850893,
+            "target_electron_flux": 4.946250978669796e+24,
+            "target_neutral_pressure": 1.7017394419061964,
+            "alpha_t": 0.414851312930254,
+            "q_parallel": 342993901.9319949,
+            "heat_flux_perp_to_target": 776412.5576342037,
+            "separatrix_z_effective": 1.7926823062281434,
+            "separatrix_electron_temp": 100.71197973369708,
+            "converged": true
+          }
+        },
+        {
+          "overrides": {
+            "target_electron_temp": 5.0,
+            "separatrix_electron_density": 2.5
+          },
+          "outputs": {
+            "seed_impurity_concentration": 0.06361073438445679,
+            "target_electron_flux": 3.930290023154573e+24,
+            "target_neutral_pressure": 1.3522018149453587,
+            "alpha_t": 0.3916137820079932,
+            "q_parallel": 346357328.33802986,
+            "heat_flux_perp_to_target": 1318242.009872701,
+            "separatrix_z_effective": 2.4253374273154327,
+            "separatrix_electron_temp": 104.94115423201661,
+            "converged": true
+          }
+        },
+        {
+          "overrides": {
+            "target_electron_temp": 5.0,
+            "separatrix_electron_density": 3.3
+          },
+          "outputs": {
+            "seed_impurity_concentration": 0.03153912831135593,
+            "target_electron_flux": 4.98725906991862e+24,
+            "target_neutral_pressure": 1.7158481247482829,
+            "alpha_t": 0.3978404974929416,
+            "q_parallel": 350410309.9176854,
+            "heat_flux_perp_to_target": 1672755.5425562593,
+            "separatrix_z_effective": 1.7249481959373967,
+            "separatrix_electron_temp": 100.88096671562288,
+            "converged": true
+          }
+        },
+        {
+          "overrides": {
+            "target_electron_temp": 10.0,
+            "separatrix_electron_density": 2.5
+          },
+          "outputs": {
+            "seed_impurity_concentration": 0.06118336370179504,
+            "target_electron_flux": 3.3900516149041063e+24,
+            "target_neutral_pressure": 1.1663347792213279,
+            "alpha_t": 0.3827206281304316,
+            "q_parallel": 350320096.04789615,
+            "heat_flux_perp_to_target": 2274085.84510336,
+            "separatrix_z_effective": 2.371621327986794,
+            "separatrix_electron_temp": 104.97127548370148,
+            "converged": true
+          }
+        },
+        {
+          "overrides": {
+            "target_electron_temp": 10.0,
+            "separatrix_electron_density": 3.3
+          },
+          "outputs": {
+            "seed_impurity_concentration": 0.028200835956771815,
+            "target_electron_flux": 4.307861141778778e+24,
+            "target_neutral_pressure": 1.4821037684568745,
+            "alpha_t": 0.3792375034972463,
+            "q_parallel": 358655269.7622032,
+            "heat_flux_perp_to_target": 2889763.0944970218,
+            "separatrix_z_effective": 1.6499232127579049,
+            "separatrix_electron_temp": 101.05363227543593,
+            "converged": true
+          }
+        },
+        {
+          "overrides": {
+            "target_electron_temp": 20.0,
+            "separatrix_electron_density": 2.5
+          },
+          "outputs": {
+            "seed_impurity_concentration": 0.06569007749400983,
+            "target_electron_flux": 2.5429877552114695e+24,
+            "target_neutral_pressure": 0.8749055763627385,
+            "alpha_t": 0.39837341707306123,
+            "q_parallel": 343191890.3930768,
+            "heat_flux_perp_to_target": 3411731.2155208304,
+            "separatrix_z_effective": 2.4710726907041343,
+            "separatrix_electron_temp": 105.02345977737613,
+            "converged": true
+          }
+        },
+        {
+          "overrides": {
+            "target_electron_temp": 20.0,
+            "separatrix_electron_density": 3.3
+          },
+          "outputs": {
+            "seed_impurity_concentration": 0.025005848304857407,
+            "target_electron_flux": 3.237326841280151e+24,
+            "target_neutral_pressure": 1.1137903830406928,
+            "alpha_t": 0.3610508430123553,
+            "q_parallel": 366698472.02396303,
+            "heat_flux_perp_to_target": 4343272.599958104,
+            "separatrix_z_effective": 1.578070125168711,
+            "separatrix_electron_temp": 101.28722411463761,
+            "converged": true
+          }
+        },
+        {
+          "overrides": {
+            "target_electron_temp": 2.34,
+            "separatrix_electron_density": 3.3,
+            "power_crossing_separatrix": 4.0
+          },
+          "outputs": {
+            "seed_impurity_concentration": 0.021699880950726048,
+            "target_electron_flux": 4.473845353722297e+24,
+            "target_neutral_pressure": 1.5392100255829466,
+            "alpha_t": 0.4267642414019109,
+            "q_parallel": 258215638.36917275,
+            "heat_flux_perp_to_target": 702259.0904753433,
+            "separatrix_z_effective": 1.5087195681090682,
+            "separatrix_electron_temp": 91.09319857379074,
+            "converged": true
+          }
+        },
+        {
+          "overrides": {
+            "target_electron_temp": 2.34,
+            "separatrix_electron_density": 3.3,
+            "power_crossing_separatrix": 8.0
+          },
+          "outputs": {
+            "seed_impurity_concentration": 0.05622067586047271,
+            "target_electron_flux": 5.575973356839392e+24,
+            "target_neutral_pressure": 1.9183931080876009,
+            "alpha_t": 0.4146827560410145,
+            "q_parallel": 469988615.36207026,
+            "heat_flux_perp_to_target": 875260.0209640237,
+            "separatrix_z_effective": 2.2772773197310525,
+            "separatrix_electron_temp": 113.53393067423086,
+            "converged": true
+          }
+        }
+      ]
+    },
+    "inverse_pdiv": {
+      "cases": [
+        {
+          "overrides": {
+            "target_electron_temp": 2.34,
+            "target_neutral_pressure": 1.0
+          },
+          "outputs": {
+            "seed_impurity_concentration": 0.1449727803859852,
+            "separatrix_electron_density": 1.7395761687112727e+19,
+            "target_electron_flux": 2.9065860758921417e+24,
+            "alpha_t": 0.4171293265466537,
+            "q_parallel": 323891713.20167774,
+            "heat_flux_perp_to_target": 456246.5469098137,
+            "separatrix_z_effective": 4.24919659564434,
+            "separatrix_electron_temp": 112.26866509631792,
+            "converged": true
+          }
+        },
+        {
+          "overrides": {
+            "target_electron_temp": 2.34,
+            "target_neutral_pressure": 2.0
+          },
+          "outputs": {
+            "seed_impurity_concentration": 0.020888563842589306,
+            "separatrix_electron_density": 3.978232715374631e+19,
+            "target_electron_flux": 5.813170153248773e+24,
+            "alpha_t": 0.4375871905542585,
+            "q_parallel": 337137972.8315178,
+            "heat_flux_perp_to_target": 912492.7801096935,
+            "separatrix_z_effective": 1.4908042986815142,
+            "separatrix_electron_temp": 98.18424826672806,
+            "converged": true
+          }
+        },
+        {
+          "overrides": {
+            "target_electron_temp": 5.0,
+            "target_neutral_pressure": 1.0
+          },
+          "outputs": {
+            "seed_impurity_concentration": 0.14376827535432907,
+            "separatrix_electron_density": 1.7258294890432965e+19,
+            "target_electron_flux": 2.9065860962698706e+24,
+            "alpha_t": 0.410257542100662,
+            "q_parallel": 326600981.7495465,
+            "heat_flux_perp_to_target": 974885.7908301367,
+            "separatrix_z_effective": 4.22390370113687,
+            "separatrix_electron_temp": 112.42074146405216,
+            "converged": true
+          }
+        },
+        {
+          "overrides": {
+            "target_electron_temp": 5.0,
+            "target_neutral_pressure": 2.0
+          },
+          "outputs": {
+            "seed_impurity_concentration": 0.018595188999551024,
+            "separatrix_electron_density": 3.933918446321297e+19,
+            "target_electron_flux": 5.813170435931127e+24,
+            "alpha_t": 0.4137060909256398,
+            "q_parallel": 347099974.762712,
+            "heat_flux_perp_to_target": 1949770.9924835826,
+            "separatrix_z_effective": 1.4385569892832424,
+            "separatrix_electron_temp": 98.63907116844568,
+            "converged": true
+          }
+        },
+        {
+          "overrides": {
+            "target_electron_temp": 10.0,
+            "target_neutral_pressure": 1.0
+          },
+          "outputs": {
+            "seed_impurity_concentration": 0.09518074349301403,
+            "separatrix_electron_density": 2.0776779743517286e+19,
+            "target_electron_flux": 2.9065854397730427e+24,
+            "alpha_t": 0.393249511165355,
+            "q_parallel": 340228067.19953364,
+            "heat_flux_perp_to_target": 1949771.141274606,
+            "separatrix_z_effective": 3.1208329670298016,
+            "separatrix_electron_temp": 108.2951534383626,
+            "converged": true
+          }
+        },
+        {
+          "overrides": {
+            "target_electron_temp": 10.0,
+            "target_neutral_pressure": 2.0
+          },
+          "outputs": {
+            "seed_impurity_concentration": 0.005874390138619512,
+            "separatrix_electron_density": 4.6298846128621265e+19,
+            "target_electron_flux": 5.813170538829832e+24,
+            "alpha_t": 0.40175737346451496,
+            "q_parallel": 355173902.4211229,
+            "heat_flux_perp_to_target": 3899542.053992808,
+            "separatrix_z_effective": 1.1525251501456482,
+            "separatrix_electron_temp": 97.19570738452319,
+            "converged": true
+          }
+        }
+      ]
+    }
+  }
+}

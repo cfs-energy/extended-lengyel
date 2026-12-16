@@ -1,17 +1,19 @@
 [tool.poetry]
 name = "extended_lengyel"
-version = "2.0.0a1"
+version = "2.0.0a2"
 description = "Extended Lengyel model for plasma edge modeling, as a cfspopcon plugin."
 authors = ["Commonwealth Fusion Systems"]
 readme = "README.md"
+packages = [{ include = "extended_lengyel", from = "src" }]
 license = "MIT"
 classifiers = [
-    "Development Status :: 5 - Production/Stable",
+    "Development Status :: 4 - Beta",
     "Intended Audience :: Science/Research",
     "Programming Language :: Python :: 3",
     "Programming Language :: Python :: 3.12",
     "Programming Language :: Python :: 3.13",
     "Programming Language :: Python :: 3.14",
+    "Programming Language :: Python :: 3.15",
     "Programming Language :: Python :: 3 :: Only",
     "Topic :: Scientific/Engineering :: Physics",
 ]
@@ -19,13 +21,14 @@ classifiers = [
 [tool.poetry.scripts]
 xlengyel = 'extended_lengyel.cli:run_extended_lengyel_cli'
 xlengyel-fit-convective-layer = 'extended_lengyel.fit_convective_layer:fit_convective_layer_cli'
+xlengyel-plot-bifurcation = 'extended_lengyel.steady_state_figure:plot_bifurcation_cli'
 
 [tool.poetry.dependencies]
 python = ">=3.12"
 
 # Core CFS Physics Libraries
-radas = "^1!2.0.1"
-cfspopcon = "^9.0.2"
+radas = "^1!2.0.3"
+cfspopcon = { git = "https://github.com/cfs-energy/cfspopcon.git", branch = "combine/pr-171-pr-180" }
 
 # Data Science Stack (Synchronized with radas/cfspopcon)
 numpy = "^2.5.5"
@@ -43,10 +46,8 @@ ipykernel = "^7.4.0"
 jupyter = "^1.1.1"
 pytest = "^9.2.0"
 pytest-cov = "^7.1.0"
-coverage = "^7.17.5"
 ruff = "^0.17.6"
-ty = "0.0.107"  # pinned: beta, diagnostics change between 0.0.x releases
-nbmake = "^1.5"
+ty = "^1.1.0"
 ipdb = "^0.13.13"
 
 [build-system]
@@ -54,8 +55,9 @@ requires = ["poetry-core>=2.0.0"]
 build-backend = "poetry.core.masonry.api"
 
 [tool.pytest.ini_options]
-addopts = "--cov=extended_lengyel --cov-report term-missing --cov-report xml:coverage.xml --verbose -s --nbmake"
-testpaths = ["tests"]
+addopts = "--verbose -s"
+testpaths = ["tests", "utilities"]
+pythonpath = ["tests"]
 filterwarnings = [
     "error",
     "default::FutureWarning",
@@ -67,7 +69,7 @@ filterwarnings = [
 [tool.ruff]
 target-version = "py312"
 line-length = 140
-extend-exclude = ["notebooks"]  # exploratory notebooks are not linted or formatted
+extend-exclude = ["notebooks", "*.md"]  # neither the notebooks nor the hand-aligned README examples are linted or formatted
 force-exclude = true  # also applies to files passed explicitly, e.g. by pre-commit
 
 [tool.ruff.lint]
@@ -104,4 +106,4 @@ convention = "google"
 python-version = "3.12"
 
 [tool.ty.src]
-include = ["extended_lengyel"]
+include = ["src"]
